@@ -603,7 +603,7 @@
             <button class="icon-btn" data-close-search aria-label="Close">${I.close}</button>
           </div>
           <input type="search" id="searchInput" placeholder="Search flowers, vases, gifts…" autocomplete="off">
-          <div class="search-hint">Try “roses”, “vase”, “FE1012” or “bouquet”</div>
+          <div class="search-hint">Try “roses”, “vase”, a product code or “bouquet”</div>
           <div class="search-results" id="searchResults"></div>
         </div>`;
       document.body.appendChild(so);
